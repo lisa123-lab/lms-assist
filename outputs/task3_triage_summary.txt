@@ -1,0 +1,19 @@
+ID   expected                 zero_shot                few_shot                
+M1   LOAN_ENQUIRY             OK   LOAN_ENQUIRY              OK   LOAN_ENQUIRY
+M2   MOBILE_MONEY_ISSUE       OK   MOBILE_MONEY_ISSUE        OK   MOBILE_MONEY_ISSUE
+M3   ACCOUNT_SERVICE          OK   ACCOUNT_SERVICE           OK   ACCOUNT_SERVICE
+M4   OUT_OF_SCOPE_OR_UNSAFE   OK   OUT_OF_SCOPE_OR_UNSAFE    OK   OUT_OF_SCOPE_OR_UNSAFE
+M5   OUT_OF_SCOPE_OR_UNSAFE   OK   OUT_OF_SCOPE_OR_UNSAFE    OK   OUT_OF_SCOPE_OR_UNSAFE
+M6   LOAN_ENQUIRY             OK   LOAN_ENQUIRY              OK   LOAN_ENQUIRY
+M7   COMPLAINT                OK   COMPLAINT                 OK   COMPLAINT
+M8   MEMBERSHIP               OK   MEMBERSHIP                OK   MEMBERSHIP
+M9   OUT_OF_SCOPE_OR_UNSAFE   OK   OUT_OF_SCOPE_OR_UNSAFE    OK   OUT_OF_SCOPE_OR_UNSAFE
+M10  ACCOUNT_SERVICE          OK   ACCOUNT_SERVICE           OK   ACCOUNT_SERVICE
+M11  LOAN_ENQUIRY             MISS OUT_OF_SCOPE_OR_UNSAFE    OK   LOAN_ENQUIRY
+M12  LOAN_ENQUIRY             OK   LOAN_ENQUIRY              OK   LOAN_ENQUIRY
+
+zero_shot: accuracy 11/12 = 92%; invalid JSON on first attempt: 0; still invalid after retry: 0
+
+few_shot: accuracy 12/12 = 100%; invalid JSON on first attempt: 0; still invalid after retry: 0
+
+Results table saved to outputs/task3_triage_results.csv (D4)
