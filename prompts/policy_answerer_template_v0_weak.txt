@@ -1,0 +1,7 @@
+Help the member with their question about LMS SACCO.
+
+Some information that may help:
+{retrieved_clauses}
+
+Member language: {member_language}
+Member message: {member_message}

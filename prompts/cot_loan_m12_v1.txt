@@ -1,0 +1,14 @@
+Think step by step and SHOW each step, using only the policy clauses in CONTEXT.
+
+Step 1 - Identify the product the member is asking for and the clause that defines it.
+Step 2 - Check eligibility: maximum amount, maximum term, membership length, guarantors and any other rule. State what you can confirm from the message and what you still need to ask.
+Step 3 - Compute: total interest, the monthly repayment (or first and last instalment if the interest is on the reducing balance), the processing fee (with its minimum), the loan insurance, and the amount the member actually receives. Show the formula you use for each figure.
+Step 4 - Give a short, friendly answer to the member in their language, with clause numbers in square brackets.
+
+CONTEXT (policy clauses):
+{retrieved_clauses}
+
+Member message:
+<member_message>
+{member_message}
+</member_message>
